@@ -18,7 +18,7 @@ while (integer >0) {
 console.log(binary);
 }
 dectobinary(10) */
-let x = [1,3,6,9];
+/* let x = [1,3,6,9];
 let y = [1,5,6,3,0,4];
 let z = []
 function map(a,b,c) {
@@ -32,4 +32,4 @@ function map(a,b,c) {
         })
     console.log(c);
 }
-map(x,y,z)
+map(x,y,z) */
