@@ -1,0 +1,25 @@
+html,
+body,
+* {
+    margin: 0;
+    pad: 0;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+:root {
+    --light-blue: #2998ff;
+    --light-orange: #ff7730;
+
+    --primary: var(--light-blue);
+}
+h1 {
+    background-color: var(--primary);
+}
+
+.light {
+    background-color: var(--light-blue);
+}
+.dark {
+    background-color: var(--light-orange);
+}
