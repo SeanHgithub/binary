@@ -34,16 +34,14 @@ function map(a,b,c) {
 }
 map(x,y,z) */
 
-document.querySelector("button").addEventListener("click", () => {
-    if(document.querySelector("body").contains("dark")) {
-        document.querySelector("body").classList.remove("dark");
-        document.querySelector("body").classList.add("light");
-    }
-    else if(document.querySelector("body").contains("light")) {
-        document.querySelector("body").classList.remove("light");
-        document.querySelector("body").classList.add("dark");
-    }
-    else {
-        document.querySelector("body").classList.add("light");
-    }
-})
+function swap() {
+  if (document.querySelector("body").classList.contains("dark")) {
+    document.querySelector("body").classList.remove("dark");
+    document.querySelector("body").classList.add("light");
+  } else {
+    document.querySelector("body").classList.remove("light");
+    document.querySelector("body").classList.add("dark");
+  }
+}
+
+document.querySelector("button").addEventListener("click", swap);
