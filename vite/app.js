@@ -1,3 +1,6 @@
+import "./style.css";
+import "@fortawesome/fontawesome-free/css/all.min.css";
+
 /* function Binarytodec(binary) {
 let x = 0;
 for(let i=0; i<=(binary.length - 1); i++) {
@@ -33,6 +36,21 @@ function map(a,b,c) {
     console.log(c);
 }
 map(x,y,z) */
+
+document.querySelector("button").addEventListener("click", function () {
+  let song = document.querySelector("audio");
+  song.play();
+});
+
+
+document.querySelector("form").addEventListener("submit", function (event) {
+  //prevent default stops page reload on submit
+  event.preventDefault();
+  let x = document.querySelector("#name");
+  console.log(x.value);
+  x.value = "";
+});
+
 
 function swap() {
   if (document.querySelector("body").classList.contains("dark")) {
