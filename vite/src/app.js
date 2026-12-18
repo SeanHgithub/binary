@@ -37,10 +37,8 @@ function map(a,b,c) {
 }
 map(x,y,z) */
 
-document.querySelector("button").addEventListener("click", function () {
-  let song = document.querySelector("audio");
-  song.play();
-});
+
+
 
 
 document.querySelector("form").addEventListener("submit", function (event) {
@@ -50,6 +48,7 @@ document.querySelector("form").addEventListener("submit", function (event) {
   console.log(x.value);
   x.value = "";
 });
+
 
 
 function swap() {
@@ -62,4 +61,14 @@ function swap() {
   }
 }
 
-document.querySelector("button").addEventListener("click", swap);
+document.querySelector("theme").addEventListener("click", swap);
+
+playlist = [];
+let song = document.querySelector("audio");
+document.querySelector("form").addEventListener("submit", function (event) {
+  //prevent default stops page reload on submit
+  event.preventDefault();
+  let audioFile = document.querySelector("#name");
+  let audioLink = URL.createObjectURL(audioFile.files[0]);
+  song.src = audioLink;
+});

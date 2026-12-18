@@ -1,0 +1,5 @@
+step 1. Make an array which will be the playlist that you will add songs to.
+step 2. Create a functional button that adds song files to the array.
+step 3. Make the form of the song a dictionary {song name, file}.
+step 4. Create a like button that adds that specific song to a new array named liked songs.
+step 5. Display the liked songs.
